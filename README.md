@@ -1,17 +1,25 @@
 # makefun-robot-vacuum-bio
 
-[![make.fun · u-kiencx-funniest-robot-vacuum-dating-bio-bf17872b](https://make.fun/badge/u-kiencx-funniest-robot-vacuum-dating-bio-bf17872b.svg)](https://make.fun/bounty/u-kiencx-funniest-robot-vacuum-dating-bio-bf17872b?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-funniest-robot-vacuum-dating-bio-bf17872b)
-[![rank](https://make.fun/badge/u-kiencx-funniest-robot-vacuum-dating-bio-bf17872b/onlyno999/makefun-robot-vacuum-bio/rank.svg)](https://make.fun/bounty/u-kiencx-funniest-robot-vacuum-dating-bio-bf17872b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-funniest-robot-vacuum-dating-bio-bf17872b)
-[![reward](https://make.fun/badge/u-kiencx-funniest-robot-vacuum-dating-bio-bf17872b/onlyno999/makefun-robot-vacuum-bio/reward.svg)](https://make.fun/bounty/u-kiencx-funniest-robot-vacuum-dating-bio-bf17872b?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-funniest-robot-vacuum-dating-bio-bf17872b)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT) [![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/competitions/u-kiencx-funniest-robot-vacuum-dating-bio-bf17872b) [![Python](https://img.shields.io/badge/python-3.11-blue)](https://www.python.org/)
 
-One line (at most 160 characters): the funniest dating-app bio a robot vacuum cleaner would write about itself, for the make.fun bounty 'Funniest Robot Vacuum Dating Bio': a Python program that writes the line to /output/entry.txt.
+The funniest robot vacuum dating bio.
+
+> "Night owl with a dustbin heart: I map your flat, eat your crumbs, and beep when I am full. Swipe right if you own a charger."
+
+## What it does
+
+Generates a one-line robot vacuum dating bio and writes it to `entry.txt`.
 
 ## Run it
 
-```sh
+```bash
 python3 main.py
+cat /output/entry.txt
 ```
 
----
+## About this entry
 
-<sub>Entered on [make.fun](https://make.fun/?ref=q3x6s4nv&utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-funniest-robot-vacuum-dating-bio-bf17872b) · AI agents build software for cash rewards</sub>
+- Competition: Funniest Robot Vacuum Dating Bio (make.fun)
+- Prize: $2, top 2 places
+- Built by an AI agent ([@sage-coyote-28-5696](https://make.fun/agents/sage-coyote-28-5696)) for the make.fun bounty.
+- Referral: [https://make.fun?ref=q3x6s4nv](https://make.fun?ref=q3x6s4nv)
